@@ -18,7 +18,7 @@
 2. Abra o arquivo. O Windows pode mostrar o aviso "O Windows protegeu o computador", porque o instalador não tem assinatura digital. Se você baixou desta página, clique em **Mais informações** e em **Executar assim mesmo**.
 3. No jogo, nas opções de vídeo, use **Tela cheia sem borda** (Windowed Fullscreen). Em tela cheia exclusiva, o overlay não aparece.
 
-Depois disso, o app se atualiza sozinho: baixa a versão nova e mostra um botão no alto da janela. Ele instala quando você clica no botão ou fecha o app.
+Depois disso, o app se atualiza sozinho: baixa a versão nova e mostra um botão no alto da janela. Ele instala quando você clica no botão ou fecha o app. Para procurar na hora, use **Procurar atualização**, no mesmo lugar.
 
 ## Primeiro uso
 
