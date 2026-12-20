@@ -77,6 +77,7 @@ A GGG não autorizou nem avaliou este app. As regras dela estão na [página par
 | O overlay não aparece por cima do jogo | Use **Tela cheia sem borda** nas opções de vídeo do jogo. |
 | O guia e o cronômetro não andam | Em **Config**, informe o caminho do `Client.txt`. Ele fica na pasta `logs` da instalação do jogo. |
 | O som novo não toca no jogo | Clique em **Salvar** na aba Filtro de loot. No jogo, escolha o filtro que começa com **Exile Sigil** ou recarregue, se ele já estava escolhido. |
+| O som do filtro está baixo no jogo | Na aba Filtro de loot, aumente o **Volume geral**, clique em **Salvar** e recarregue o filtro no jogo. |
 | O `y` não sai no chat do jogo | Em **Config**, troque a tecla do item por uma combinação, como `Alt` + `Y`. |
 
 Achou outro problema? [Abra uma issue](https://github.com/raphasparda/exile-sigil-release/issues) e conte o que aconteceu e qual é a sua versão.
